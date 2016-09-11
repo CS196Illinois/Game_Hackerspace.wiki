@@ -30,11 +30,11 @@
             * Pathfinding
                 * DFS/BFS
                 * Djikstra
-                * **A* **
-        * ** Decisions ** 
+                * **A***
+        * **Decisions** 
             * Decision Tree
             * FSM / Hierarchical FSM / Decision Tree + FSM
-            * ** Behaviour Trees **
+            * **Behaviour Trees**
             * Fuzziness / markov system
             * Goal oriented decisions
         * Coordination
